@@ -182,15 +182,15 @@ EN = {
     'Công ty TNHH SANSHIN': 'SANSHIN Co., Ltd.',
     'Tour Hội An lung linh': 'The sparkling Hoi An tour',
     'Cảm nhận về tour Bà Nà Hills do công ty tổ chức': 'Impressions of the Ba Na Hills tour we organized',
-    'Kinh nghiệm và thông tin du lịch Đà Nẵng, Hội An, Huế dành cho du khách Nhật Bản và Hàn Quốc':
-        'Travel tips and information on Da Nang, Hoi An and Hue for visitors from Japan and Korea',
+    'Kinh nghiệm và thông tin du lịch Đà Nẵng, Hội An, Huế dành cho du khách Nhật Bản':
+        'Travel tips and information on Da Nang, Hoi An and Hue for visitors from Japan',
     'Cầu Vàng Bà Nà Hills: kinh nghiệm đi cáp treo và giờ đẹp để ngắm cảnh': 'Golden Bridge at Ba Na Hills: cable car tips and the best time for views',
     'Hội An về đêm: thả đèn hoa đăng và những món ăn nên thử': 'Hoi An at night: floating lanterns and dishes you should try',
     'Thánh địa Mỹ Sơn: vì sao nên đi vào buổi sáng': 'My Son Sanctuary: why you should go in the morning',
     'Khám phá lăng Khải Định, lăng Tự Đức và Đại Nội trong một ngày ở Huế': 'Khai Dinh Tomb, Tu Duc Tomb and the Imperial City: one day in Hue',
     'Cầu Rồng phun lửa và du thuyền sông Hàn: lịch trình buổi tối ở Đà Nẵng': 'Dragon Bridge fire show and Han River cruise: an evening in Da Nang',
     'Ngũ Hành Sơn, biển Mỹ Khê và chùa Linh Ứng: nửa ngày tham quan Đà Nẵng': 'Marble Mountains, My Khe Beach and Linh Ung Pagoda: a half-day in Da Nang',
-    '108, Phạm Xuân Ẩn, Cẩm Lệ, Đà Nẵng': '108, Phạm Xuân Ẩn, Cẩm Lệ, Đà Nẵng',
+    '111, Cồn Dầu 24, phường Hoà Xuân, Thành phố Đà Nẵng': '111, Cồn Dầu 24, phường Hoà Xuân, Thành phố Đà Nẵng',
 }
 
 EN_PREFIX = {
@@ -233,7 +233,7 @@ EN.update({
     'TOUR RIÊNG': 'CUSTOM PRIVATE TOURS',
     'Thiết kế lịch trình theo yêu cầu, xe riêng 4–16 chỗ': 'Tailor-made itineraries with a private 4–16 seat vehicle',
     'HƯỚNG DẪN VIÊN': 'LOCAL GUIDES',
-    'Hỗ trợ tiếng Nhật và tiếng Hàn': 'Japanese and Korean spoken',
+    'Hỗ trợ tiếng Nhật': 'Japanese spoken',
     'BÁO GIÁ 24 GIỜ': 'QUOTE IN 24 HOURS',
     'Báo giá rõ ràng, minh bạch qua email hoặc LINE': 'Clear, transparent quotes by email or LINE',
     'Đón tiễn sân bay': 'Airport transfers',
@@ -243,12 +243,12 @@ EN.update({
     'Khách sạn & nhà hàng': 'Hotels & restaurants',
     'Đặt phòng, đặt bàn, set menu riêng cho khách': 'Room and table reservations, set menus just for you',
     'Phiên dịch': 'Interpreting',
-    'Phiên dịch tiếng Nhật, tiếng Hàn cho tour và công tác': 'Japanese and Korean interpreters for tours and business trips',
+    'Phiên dịch tiếng Nhật cho tour và công tác': 'Japanese interpreters for tours and business trips',
     'NHẬN BÁO GIÁ': 'GET A QUOTE',
     'TRONG 24 GIỜ': 'WITHIN 24 HOURS',
     'Yêu cầu báo giá': 'Request a quote',
-    'Khánh An Tourism — tour Đà Nẵng – Hội An – Huế, đưa đón và hướng dẫn viên tiếng Nhật, tiếng Hàn.':
-        'Khánh An Tourism — Da Nang, Hoi An and Hue tours, transfers and Japanese/Korean-speaking guides.',
+    'Khánh An Tourism — tour Đà Nẵng – Hội An – Huế, đưa đón và hướng dẫn viên tiếng Nhật.':
+        'Khánh An Tourism — Da Nang, Hoi An and Hue tours, transfers and Japanese-speaking guides.',
     # tour
     'Tham quan Đà Nẵng nửa ngày (buổi chiều)': 'Da Nang half-day sightseeing (afternoon)',
     'Ngũ Hành Sơn – biển Mỹ Khê – chùa Linh Ứng – Cầu Rồng – bảo tàng Chăm – chợ Hàn – nhà thờ Đà Nẵng':
@@ -310,7 +310,7 @@ EN['Cho chúng tôi biết ngày đi, số người, có trẻ nhỏ hoặc ngư
 PAGES_EN = {
     'Khánh An Tourism について': 'About Khánh An Tourism',
     '現地密着の手配': 'Local, hands-on arrangements',
-    '日本語・韓国語対応': 'Japanese & Korean support',
+    '日本語対応': 'Japanese support',
     '人気のオプショナルツアー': 'Popular optional tours',
     '24時間ホットライン': '24-hour hotline',
     '私たちのサービス': 'Our services',
@@ -327,7 +327,6 @@ PAGES_EN = {
     '空港での出迎え・ファストトラックの手配': 'Airport meet-and-greet and fast-track arrangements',
     '募集職種': 'Open positions',
     '日本語ツアーガイド': 'Japanese-speaking tour guide',
-    '韓国語ツアーガイド': 'Korean-speaking tour guide',
     'ツアーオペレーター': 'Tour operator',
     '営業・カスタマーサポート': 'Sales & customer support',
     '応募方法': 'How to apply',
@@ -366,8 +365,8 @@ PAGES_EN = {
 }
 
 PAGES_EN_PREFIX = {
-    'ダナン発、ホイアン・フエまで': 'From Da Nang to Hoi An and Hue — a local travel agency that stays close to guests from Japan and Korea.',
-    'Khánh An Tourism は、ベトナム中部': 'Khánh An Tourism is a local travel agency based in Da Nang, central Vietnam, arranging trips centered on Da Nang, Hoi An and Hue. We offer consultations in Japanese and Korean and plan trips to suit your wishes — night sightseeing, Hoi An, My Son Sanctuary, Hue, Ba Na Hills and more.',
+    'ダナン発、ホイアン・フエまで': 'From Da Nang to Hoi An and Hue — a local travel agency that stays close to guests from Japan.',
+    'Khánh An Tourism は、ベトナム中部': 'Khánh An Tourism is a local travel agency based in Da Nang, central Vietnam, arranging trips centered on Da Nang, Hoi An and Hue. We offer consultations in Japanese and plan trips to suit your wishes — night sightseeing, Hoi An, My Son Sanctuary, Hue, Ba Na Hills and more.',
     'ダナンの事務所から': 'From our Da Nang office, we arrange hotels, transfers, guides and meals all in one place.',
     '出発前のご相談から': 'From pre-departure consultation to on-site support, you can rely on us in your own language.',
     'ダナン市内、バーナーヒルズ、ホイアン': 'A curated selection of classic courses covering Da Nang city, Ba Na Hills, Hoi An, My Son Sanctuary and Hue.',
@@ -384,11 +383,10 @@ PAGES_EN_PREFIX = {
     'ツアーのご相談・お見積もりは': 'Feel free to contact us for tour consultations and quotes.',
     'ダナンで、お客様の旅を': 'We are looking for teammates in Da Nang to help create our guests’ journeys.',
     'ダナン・ホイアン・フエで日本のお客様': 'Guide Japanese guests around Da Nang, Hoi An and Hue. Conversational Japanese required.',
-    '韓国のお客様をご案内': 'Guide Korean guests. Conversational Korean required.',
     'ホテル・車・ガイドの手配、スケジュール': 'Arrange hotels, vehicles and guides, and manage schedules.',
     'お問い合わせ対応、お見積もり作成': 'Handle inquiries, prepare quotes and provide guidance via LINE.',
     '履歴書と希望職種を': 'Please send your CV and desired position to Khanhantourism@gmail.com. After reviewing your documents, we will contact you about an interview.',
-    '勤務地:': 'Workplace: 108, Phạm Xuân Ẩn, Cẩm Lệ, Đà Nẵng',
+    '勤務地:': 'Workplace: 111, Cồn Dầu 24, phường Hoà Xuân, Thành phố Đà Nẵng',
     'ご予約からお支払いまで': 'The booking-to-payment process and the payment methods available.',
     '料金と内容をご案内': 'We explain the price and details. Your booking is confirmed once you agree.',
     'ご案内した方法でお支払い': 'Please pay using the method we provide. After confirmation, we send you a booking confirmation.',

@@ -582,7 +582,8 @@
     var a = ev.target.closest('.op-book');
     if (!a) return;
     ev.preventDefault();
-    var t = a.closest('.box-text').querySelector('.product-title');
+    var box = a.closest('.box-text');
+    var t = box ? box.querySelector('.product-title') : document.querySelector('main h1');
     tourName.textContent = t ? t.textContent.trim() : '';
     q('.bk-done').hidden = true;
     var d = q('input[name=date]');

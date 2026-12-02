@@ -68,8 +68,8 @@ X = {
    ('歩きやすい靴、日焼け止め、飲み物をご用意ください。野生動物に出会った場合は、距離を保って静かに観察しましょう。ゴミは持ち帰り、自然環境を大切にしてください。',
     '편한 신발, 선크림, 음료를 준비하세요. 야생동물을 만나면 거리를 두고 조용히 관찰하세요. 쓰레기는 가져가고 자연환경을 소중히 해 주세요.',
     'Bring comfortable shoes, sunscreen and drinks. If you meet wildlife, keep your distance and watch quietly. Take your rubbish with you and respect the environment.'),
-   ('Khánh An Tourismでは、リンウン寺を含むダナン市内観光や、ホテルからの送迎付きプランをご案内します。日本語・韓国語ガイドもご相談ください。',
+   ('Khánh An Tourismでは、リンウン寺を含むダナン市内観光や、ホテルからの送迎付きプランをご案内します。日本語ガイドもご相談ください。',
     'Khánh An Tourism은 린응사를 포함한 다낭 시내 관광과 호텔 송영이 포함된 플랜을 안내해 드립니다. 일본어·한국어 가이드도 문의해 주세요.',
-    'Khanh An Tourism offers Da Nang city tours that include Linh Ung Pagoda, with hotel transfers. Ask us about Japanese- or Korean-speaking guides too.')]),
+    'Khanh An Tourism offers Da Nang city tours that include Linh Ung Pagoda, with hotel transfers. Ask us about Japanese-speaking guides too.')]),
  ],
 }

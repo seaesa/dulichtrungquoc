@@ -34,9 +34,9 @@ X = {
    ('午前中に王宮を見学し、昼食に宮廷料理の流れをくむフエ料理を楽しんだあと、午後に香江沿いの廟を訪れる行程が定番です。フエ名物のブン・ボー・フエ（ピリ辛の牛肉麺）やバインベオ、バインコアイなどは、ぜひ試したい味です。',
     '오전에 황궁을 관람하고 점심으로 궁중 요리의 맥을 잇는 후에 요리를 즐긴 뒤, 오후에 향강변의 능을 방문하는 일정이 정석입니다. 후에 명물 분보후에(매콤한 소고기 국수), 반베오, 반코아이 등은 꼭 맛보고 싶은 음식입니다.',
     'A classic day is to tour the Imperial City in the morning, enjoy Hue cuisine rooted in the royal kitchen at lunch, and visit tombs along the Perfume River in the afternoon. Try Hue specialities such as bun bo Hue, spicy beef noodle soup, banh beo and banh khoai.'),
-   ('フエの廟のうち、カイディン帝廟、トゥドゥック帝廟、ミンマン帝廟などは特に人気です。1日で複数を回るなら、車と日本語・韓国語ガイド付きのツアーが便利です。',
+   ('フエの廟のうち、カイディン帝廟、トゥドゥック帝廟、ミンマン帝廟などは特に人気です。1日で複数を回るなら、車と日本語ガイド付きのツアーが便利です。',
     '후에의 능 중에서 카이딘 황릉, 뜨득 황릉, 민망 황릉 등은 특히 인기입니다. 하루에 여러 곳을 돌려면 차와 일본어·한국어 가이드가 포함된 투어가 편리합니다.',
-    'Among Hue’s tombs, those of Khai Dinh, Tu Duc and Minh Mang are especially popular. To visit several in a day, a tour with a car and a Japanese- or Korean-speaking guide is convenient.')]),
+    'Among Hue’s tombs, those of Khai Dinh, Tu Duc and Minh Mang are especially popular. To visit several in a day, a tour with a car and a Japanese-speaking guide is convenient.')]),
   (TIPS, [
    ('王宮内は広いため、歩きやすい靴と帽子、水を準備しましょう。宮殿や廟では、肩と膝が隠れる服装が望まれます。写真撮影は多くの場所で可能ですが、立入禁止の表示がある場所には入らないでください。',
     '황궁 안은 넓으니 편한 신발과 모자, 물을 준비하세요. 궁전과 사당에서는 어깨와 무릎을 가리는 복장이 바람직합니다. 사진 촬영은 많은 곳에서 가능하지만 출입 금지 표시가 있는 곳에는 들어가지 마세요.',
@@ -78,8 +78,8 @@ X = {
    ('階段が多く急なため、歩きやすい靴で、無理のないペースで上りましょう。肩と膝が隠れる服装が望ましいです。入場料や開館時間は変更されることがあります。',
     '계단이 많고 가파르니 편한 신발을 신고 무리 없는 속도로 오르세요. 어깨와 무릎을 가리는 복장이 바람직합니다. 입장료와 개관 시간은 변경될 수 있습니다.',
     'There are many steep steps, so wear comfortable shoes and climb at an easy pace. Cover shoulders and knees. Entry fees and opening hours may change.'),
-   ('Khánh An Tourismでは、カイディン帝廟を含むフエの帝廟めぐりツアーをご案内します。日本語・韓国語ガイドのご希望もお気軽にどうぞ。',
+   ('Khánh An Tourismでは、カイディン帝廟を含むフエの帝廟めぐりツアーをご案内します。日本語ガイドのご希望もお気軽にどうぞ。',
     'Khánh An Tourism은 카이딘 황릉을 포함한 후에 황릉 투어를 안내해 드립니다. 일본어·한국어 가이드가 필요하시면 편하게 문의해 주세요.',
-    'Khanh An Tourism offers Hue royal-tomb tours that include Khai Dinh’s Tomb. Feel free to ask for a Japanese- or Korean-speaking guide.')]),
+    'Khanh An Tourism offers Hue royal-tomb tours that include Khai Dinh’s Tomb. Feel free to ask for a Japanese-speaking guide.')]),
  ],
 }

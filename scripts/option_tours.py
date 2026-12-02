@@ -1,7 +1,7 @@
 """Tour tuỳ chọn tại Đà Nẵng – Hội An – Huế (mục "おすすめツアー").
 
 Theo bảng "Tour OP (bản mới update 10.2026)". Mỗi tour có tên/lịch trình bằng tiếng Việt (gốc),
-tiếng Nhật và tiếng Hàn; i18n.py lấy bản dịch từ ROWS bên dưới.
+tiếng Nhật; i18n.py lấy bản dịch từ ROWS bên dưới.
 price: giá thấp nhất (USD); from_=True khi có nhiều phương án giá (hiện "〜").
 """
 
@@ -42,8 +42,8 @@ LABELS += [
 LABELS += [
     ('TOUR RIÊNG', 'オーダーメイドの専用ツアー', '맞춤형 프라이빗 투어'),
     ('Thiết kế lịch trình theo yêu cầu, xe riêng 4–16 chỗ', 'ご希望に合わせた日程設計。4〜16人乗りの専用車', '요청에 맞춘 일정 설계, 4~16인승 전용 차량'),
-    ('HƯỚNG DẪN VIÊN', '日本語・韓国語ガイド', '일본어·한국어 가이드'),
-    ('Hỗ trợ tiếng Nhật và tiếng Hàn', '日本語・韓国語に対応', '일본어·한국어 지원'),
+    ('HƯỚNG DẪN VIÊN', '日本語ガイド', '일본어·한국어 가이드'),
+    ('Hỗ trợ tiếng Nhật', '日本語に対応', '일본어·한국어 지원'),
     ('BÁO GIÁ 24 GIỜ', '24時間以内にお見積もり', '24시간 내 견적'),
     ('Báo giá rõ ràng, minh bạch qua email hoặc LINE', 'メールまたはLINEで、明朗なお見積もりをお届け', '이메일 또는 LINE으로 투명한 견적 제공'),
     ('Đón tiễn sân bay', '空港送迎', '공항 송영'),
@@ -53,14 +53,14 @@ LABELS += [
     ('Khách sạn & nhà hàng', 'ホテル＆レストラン', '호텔 & 레스토랑'),
     ('Đặt phòng, đặt bàn, set menu riêng cho khách', 'お部屋・お席の予約、お客様専用のセットメニュー', '객실·좌석 예약, 고객 맞춤 세트 메뉴'),
     ('Phiên dịch', '通訳', '통역'),
-    ('Phiên dịch tiếng Nhật, tiếng Hàn cho tour và công tác', 'ツアーや出張のための日本語・韓国語通訳', '투어와 출장을 위한 일본어·한국어 통역'),
+    ('Phiên dịch tiếng Nhật cho tour và công tác', 'ツアーや出張のための日本語通訳', '투어와 출장을 위한 일본어·한국어 통역'),
     ('NHẬN BÁO GIÁ', 'お見積もりを', '견적을'),
     ('TRONG 24 GIỜ', '24時間以内にお届け', '24시간 내 받아보세요'),
     ('Cho chúng tôi biết ngày đi, số người, có trẻ nhỏ hoặc người cao tuổi đi cùng hay không. Chúng tôi sẽ gửi lịch trình và báo giá trong vòng 24 giờ.',
      '出発日・人数・お子様やご年配の方のご同行の有無をお知らせください。24時間以内に日程案とお見積もりをお送りします。',
      '출발일, 인원, 어린이나 어르신 동반 여부를 알려 주세요. 24시간 이내에 일정안과 견적을 보내 드립니다.'),
     ('Yêu cầu báo giá', '見積もりを依頼する', '견적 요청하기'),
-    ('Khánh An Tourism — tour Đà Nẵng – Hội An – Huế, đưa đón và hướng dẫn viên tiếng Nhật, tiếng Hàn.',
+    ('Khánh An Tourism — tour Đà Nẵng – Hội An – Huế, đưa đón và hướng dẫn viên tiếng Nhật.',
      'Khánh An Tourism — ダナン・ホイアン・フエのオプショナルツアー、送迎、ガイド手配。',
      'Khánh An Tourism — 다낭·호이안·후에 옵션 투어, 송영, 가이드 수배.'),
 ]

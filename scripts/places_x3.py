@@ -38,9 +38,9 @@ X = {
    ('日中は日差しが強いため、帽子、日焼け止め、水を用意しましょう。観光客が多い場所ではスリや客引きに注意が必要です。ボートや人力車を利用する際は、事前に料金と所要時間を確認しておくと安心です。',
     '낮에는 햇볕이 강하니 모자, 선크림, 물을 준비하세요. 관광객이 많은 곳에서는 소매치기와 호객에 주의가 필요합니다. 보트나 시클로를 이용할 때는 미리 요금과 소요 시간을 확인해 두면 안심입니다.',
     'The sun is strong by day, so bring a hat, sunscreen and water. In crowded places, watch for pickpockets and touts. Before taking a boat or cyclo, confirm the price and duration.'),
-   ('Khánh An Tourismでは、ホイアン半日・1日ツアーやランタン体験、ダナンからの送迎をご案内します。日本語・韓国語ガイドの手配もお任せください。',
+   ('Khánh An Tourismでは、ホイアン半日・1日ツアーやランタン体験、ダナンからの送迎をご案内します。日本語ガイドの手配もお任せください。',
     'Khánh An Tourism은 호이안 반일·일일 투어, 등불 체험, 다낭에서의 송영을 안내해 드립니다. 일본어·한국어 가이드 수배도 맡겨 주세요.',
-    'Khanh An Tourism offers half-day and full-day Hoi An tours, lantern experiences and transfers from Da Nang. We can also arrange Japanese- or Korean-speaking guides.')]),
+    'Khanh An Tourism offers half-day and full-day Hoi An tours, lantern experiences and transfers from Da Nang. We can also arrange Japanese-speaking guides.')]),
  ],
  'my-son': [
   (('ミーソン聖地とは', '미선 성지는', 'About My Son Sanctuary'), [
@@ -75,8 +75,8 @@ X = {
    ('日陰が少ないため、帽子、日焼け止め、水は必須です。虫よけもあると安心です。遺跡の石や壁には触れず、立入禁止の場所には入らないようにしましょう。',
     '그늘이 적어 모자, 선크림, 물은 필수입니다. 방충제도 있으면 안심입니다. 유적의 돌과 벽에는 손대지 말고 출입 금지 구역에는 들어가지 마세요.',
     'There is little shade, so a hat, sunscreen and water are essential, and insect repellent helps. Do not touch the stones or walls, and stay out of restricted areas.'),
-   ('Khánh An Tourismでは、ミーソン聖地とホイアンを組み合わせたツアーや、半日プランをご用意しています。日本語・韓国語ガイドのご希望もご相談ください。',
+   ('Khánh An Tourismでは、ミーソン聖地とホイアンを組み合わせたツアーや、半日プランをご用意しています。日本語ガイドのご希望もご相談ください。',
     'Khánh An Tourism은 미선 성지와 호이안을 결합한 투어와 반일 플랜을 준비하고 있습니다. 일본어·한국어 가이드도 문의해 주세요.',
-    'Khanh An Tourism offers tours combining My Son Sanctuary and Hoi An, and half-day plans. Ask us about Japanese- or Korean-speaking guides too.')]),
+    'Khanh An Tourism offers tours combining My Son Sanctuary and Hoi An, and half-day plans. Ask us about Japanese-speaking guides too.')]),
  ],
 }

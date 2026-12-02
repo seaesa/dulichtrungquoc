@@ -108,8 +108,8 @@ X = {
    ('入場料や開館時間は変更されることがあります。歩きやすい靴と、肩と膝が隠れる服装でお越しください。建物の内部では、装飾に手を触れないようにしましょう。',
     '입장료와 개관 시간은 변경될 수 있습니다. 편한 신발과 어깨·무릎을 가리는 복장으로 오세요. 건물 내부에서는 장식에 손대지 마세요.',
     'Entry fees and opening hours may change. Wear comfortable shoes and cover shoulders and knees. Do not touch the decoration inside the buildings.'),
-   ('Khánh An Tourismでは、ドンカイン帝廟を含むフエの帝廟めぐりをご案内します。日本語・韓国語ガイドのご希望もご相談ください。',
+   ('Khánh An Tourismでは、ドンカイン帝廟を含むフエの帝廟めぐりをご案内します。日本語ガイドのご希望もご相談ください。',
     'Khánh An Tourism은 동카인 황릉을 포함한 후에 황릉 투어를 안내해 드립니다. 일본어·한국어 가이드도 문의해 주세요.',
-    'Khanh An Tourism offers Hue royal-tomb tours including Dong Khanh’s Tomb. Ask us about Japanese- or Korean-speaking guides too.')]),
+    'Khanh An Tourism offers Hue royal-tomb tours including Dong Khanh’s Tomb. Ask us about Japanese-speaking guides too.')]),
  ],
 }

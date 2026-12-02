@@ -1,4 +1,4 @@
-"""Bản dịch trang chủ: tiếng Nhật (mặc định, index.html) và tiếng Hàn (ko.html).
+"""Bản dịch trang: tiếng Nhật (mặc định, /) và tiếng Anh (/en/). Cột tiếng Hàn trong dữ liệu không còn được xuất.
 
 build-html.py dựng trang bằng tiếng Việt rồi gọi render(page, lang). Hàm này dịch chữ trong
 nội dung và trong các thuộc tính alt/title/aria-label/placeholder/value/content theo bảng TR
@@ -13,7 +13,6 @@ import i18n_en
 
 LANGS = {
     'ja': dict(file='index.html', html_lang='ja', label='日本語', flag='JP'),
-    'ko': dict(file='ko.html', html_lang='ko', label='한국어', flag='KR'),
     'en': dict(file='en.html', html_lang='en', label='English', flag='EN'),
 }
 DEFAULT = 'ja'
@@ -31,7 +30,7 @@ def en_page(ja):
 
 
 def page_url(lang, slug=None):
-    """URL sạch (không .html). Tiếng Nhật: /slug/ ; tiếng Hàn: /ko/slug/ ; trang chủ: / và /ko/."""
+    """URL sạch (không .html). Tiếng Nhật: /slug/ ; tiếng Anh: /en/slug/ ; trang chủ: / và /en/."""
     base = '/' if lang == DEFAULT else f'/{lang}/'
     return base + (f'{slug}/' if slug else '')
 
@@ -41,7 +40,7 @@ def page_file(lang, slug=None):
     return page_url(lang, slug).lstrip('/') + 'index.html'
 
 
-# (tiếng Việt, tiếng Nhật, tiếng Hàn)
+# (tiếng Việt, tiếng Nhật)
 _ROWS = [
     ('Khánh An Tourism - Trang chủ', 'Khánh An Tourism - ホーム', 'Khánh An Tourism - 홈'),
     ('Khánh An Tourism — tour trong nước, tour nước ngoài, visa, vé máy bay.',
@@ -258,8 +257,8 @@ _ROWS = [
 
 # Bài viết / tin tức miền Trung
 _ROWS += [
-    ('Kinh nghiệm và thông tin du lịch Đà Nẵng, Hội An, Huế dành cho du khách Nhật Bản và Hàn Quốc',
-     'ダナン・ホイアン・フエを旅する日本・韓国のお客様向けの旅行情報とヒントをお届けします。',
+    ('Kinh nghiệm và thông tin du lịch Đà Nẵng, Hội An, Huế dành cho du khách Nhật Bản',
+     'ダナン・ホイアン・フエを旅する日本のお客様向けの旅行情報とヒントをお届けします。',
      '다낭·호이안·후에를 여행하는 일본·한국 고객을 위한 여행 정보와 팁을 전해 드립니다.'),
     ('Cầu Vàng Bà Nà Hills: kinh nghiệm đi cáp treo và giờ đẹp để ngắm cảnh',
      'バーナーヒルズのゴールデンブリッジ：ケーブルカーの乗り方と景色が美しい時間帯',
@@ -342,7 +341,7 @@ _ROWS += [
 _ROWS += option_tours.ROWS
 
 # Địa chỉ giữ nguyên tiếng Việt (không dịch lẻ từng địa danh bên trong)
-for _addr in ['108, Phạm Xuân Ẩn, Cẩm Lệ, Đà Nẵng']:
+for _addr in ['111, Cồn Dầu 24, phường Hoà Xuân, Thành phố Đà Nẵng']:
     _ROWS.append((_addr, _addr, _addr))
 
 PLACE_NAMES = ['Cầu Vàng', 'Bà Nà Hills', 'Phố cổ Hội An', 'Cầu Rồng', 'Ngũ Hành Sơn', 'Biển Mỹ Khê', 'Bán đảo Sơn Trà']
@@ -361,7 +360,7 @@ for _n in PLACE_NAMES:
     TR['Xem ' + _n] = {'ja': TR[_n]['ja'] + 'を見る', 'ko': TR[_n]['ko'] + ' 보기', 'en': 'View ' + TR[_n]['en']}
 
 # Tên riêng / địa chỉ được giữ nguyên tiếng Việt (không báo là chưa dịch)
-KEEP = ['108, Phạm Xuân Ẩn, Cẩm Lệ, Đà Nẵng', 'Jean-Pierre Dalbéra', 'Khánh An', 'KHÁNH AN', 'Nguyễn Khả Tâm', 'Phạm Xuân Ẩn', 'Trần Thanh Minh Khuê']
+KEEP = ['111, Cồn Dầu 24, phường Hoà Xuân, Thành phố Đà Nẵng', 'Jean-Pierre Dalbéra', 'Khánh An', 'KHÁNH AN', 'Nguyễn Khả Tâm', 'Cồn Dầu', 'Trần Thanh Minh Khuê']
 
 _KEYS = sorted(TR, key=len, reverse=True)
 # Chữ trong HTML đã được escape (&amp;...), nên khớp theo dạng đã escape

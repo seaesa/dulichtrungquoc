@@ -26,9 +26,9 @@ X = {
    ('歩く距離と階段が多いため、歩きやすい靴が必須です。山上は平地より数度涼しく、風が強い日もあるので、薄手の上着があると安心です。日差しが強い日は帽子や日焼け止めも忘れずに。小さなお子様連れやご年配の方は、無理のないペースで、休憩を挟みながら回りましょう。',
     '걷는 거리와 계단이 많아 편한 신발이 필수입니다. 산 위는 평지보다 몇 도 선선하고 바람이 센 날도 있어 얇은 겉옷이 있으면 좋습니다. 햇볕이 강한 날은 모자와 선크림도 챙기세요. 어린이 동반이나 어르신은 무리하지 말고 휴식을 넣으며 둘러보세요.',
     'There is a lot of walking and many steps, so comfortable shoes are a must. It is a few degrees cooler up the mountain and windy at times, so a thin jacket helps. Bring a hat and sunscreen on sunny days. With young children or older travellers, go at an easy pace and take breaks.'),
-   ('Khánh An Tourismでは、バーナーヒルズのチケット手配、ダナンやホイアンからの送迎、日本語・韓国語ガイドの手配をお手伝いします。人数や日程をお知らせいただければ、ご希望に合わせたプランとお見積もりをご案内します。',
+   ('Khánh An Tourismでは、バーナーヒルズのチケット手配、ダナンやホイアンからの送迎、日本語ガイドの手配をお手伝いします。人数や日程をお知らせいただければ、ご希望に合わせたプランとお見積もりをご案内します。',
     'Khánh An Tourism에서는 바나힐 티켓 수배, 다낭·호이안에서의 송영, 일본어·한국어 가이드 수배를 도와드립니다. 인원과 일정을 알려 주시면 요청에 맞춘 플랜과 견적을 안내해 드립니다.',
-    'Khanh An Tourism can arrange Ba Na Hills tickets, transfers from Da Nang or Hoi An, and a Japanese- or Korean-speaking guide. Tell us your group size and dates and we will send a plan and quote to suit you.')]),
+    'Khanh An Tourism can arrange Ba Na Hills tickets, transfers from Da Nang or Hoi An, and a Japanese-speaking guide. Tell us your group size and dates and we will send a plan and quote to suit you.')]),
  ],
  'ba-na-hills': [
   (('バーナーヒルズとは', '바나힐은', 'About Ba Na Hills'), [
@@ -56,9 +56,9 @@ X = {
    ('山の上は涼しく、風や霧で体感温度が下がることがあります。薄手の上着、歩きやすい靴、日焼け止めを用意しましょう。人気スポットは昼前後に混み合うため、午前の早い時間に到着し、ゴールデンブリッジを先に訪れるのがおすすめです。',
     '산 위는 선선하고 바람과 안개로 체감 온도가 내려가기도 합니다. 얇은 겉옷, 편한 신발, 선크림을 준비하세요. 인기 스팟은 정오 무렵 붐비니 오전 이른 시간에 도착해 골든 브리지를 먼저 보는 것을 추천합니다.',
     'It is cool on the mountain and wind or mist can make it feel colder. Bring a thin jacket, comfortable shoes and sunscreen. Popular spots get crowded around midday, so arrive early and visit the Golden Bridge first.'),
-   ('Khánh An Tourismでは、バーナーヒルズ日帰りツアーや、ダナン・ホイアンとの組み合わせプランをご用意しています。日本語・韓国語ガイドの手配もお気軽にご相談ください。',
+   ('Khánh An Tourismでは、バーナーヒルズ日帰りツアーや、ダナン・ホイアンとの組み合わせプランをご用意しています。日本語ガイドの手配もお気軽にご相談ください。',
     'Khánh An Tourism은 바나힐 당일 투어와 다낭·호이안 결합 플랜을 준비하고 있습니다. 일본어·한국어 가이드 수배도 편하게 문의해 주세요.',
-    'Khanh An Tourism offers Ba Na Hills day tours and plans that combine Da Nang and Hoi An. Feel free to ask about Japanese- or Korean-speaking guides too.')]),
+    'Khanh An Tourism offers Ba Na Hills day tours and plans that combine Da Nang and Hoi An. Feel free to ask about Japanese-speaking guides too.')]),
  ],
  'cau-rong': [
   (('ドラゴン橋とは', '용다리는', 'About the Dragon Bridge'), [
@@ -116,8 +116,8 @@ X = {
    ('寺院や洞窟に入る際は、肩と膝が隠れる服装を心がけてください。階段が多いため歩きやすい靴を選び、飲み物を持参しましょう。入場券は窓口で購入でき、エレベーターは別料金になることがあります。',
     '사원과 동굴에 들어갈 때는 어깨와 무릎을 가리는 복장을 갖추세요. 계단이 많으니 편한 신발을 신고 음료를 챙기세요. 입장권은 매표소에서 구입하며 엘리베이터는 별도 요금일 수 있습니다.',
     'Cover shoulders and knees when entering pagodas and caves. Wear comfortable shoes for the many steps and bring water. Tickets are sold at the entrance, and the lift may cost extra.'),
-   ('Khánh An Tourismでは、五行山・ミーケービーチ・リンウン寺をめぐる半日ツアーや、ホイアンへの移動と組み合わせたプランをご用意しています。日本語・韓国語ガイドのご希望もお知らせください。',
+   ('Khánh An Tourismでは、五行山・ミーケービーチ・リンウン寺をめぐる半日ツアーや、ホイアンへの移動と組み合わせたプランをご用意しています。日本語ガイドのご希望もお知らせください。',
     'Khánh An Tourism은 오행산·미케 해변·린응사를 도는 반일 투어와 호이안 이동을 결합한 플랜을 준비하고 있습니다. 일본어·한국어 가이드가 필요하시면 알려 주세요.',
-    'Khanh An Tourism offers a half-day tour of the Marble Mountains, My Khe Beach and Linh Ung Pagoda, as well as plans that combine them with the transfer to Hoi An. Let us know if you would like a Japanese- or Korean-speaking guide.')]),
+    'Khanh An Tourism offers a half-day tour of the Marble Mountains, My Khe Beach and Linh Ung Pagoda, as well as plans that combine them with the transfer to Hoi An. Let us know if you would like a Japanese-speaking guide.')]),
  ],
 }

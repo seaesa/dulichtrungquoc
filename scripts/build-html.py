@@ -100,6 +100,7 @@ def credits_for(imgs):
 
 def option_card(t):
     vi_title, vi_route = t['title'][0], t['route'][0]
+    href = f"{t['slug']}.html" if t.get('slug') else '#'
     price = f"${t['price']:,}{'〜' if t.get('from_') else ''}"
     meal_row = (f'<div class="thong-tin-sp"><div class="khoi-hanh"><span class="label"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Bữa ăn: </span><span class="value">{e(t["meal"])}</span></div></div>'
                 if t.get('meal') else '')
@@ -109,13 +110,13 @@ def option_card(t):
               <div class="product-small box has-hover box-text-bottom op-card">
                 <div class="box-image">
                   <div class="image-overlay-add image-cover">
-                    <a href="#" aria-label="{e(vi_title)}">{lazy(t['img'], vi_title)}</a>
+                    <a href="{href}" aria-label="{e(vi_title)}">{lazy(t['img'], vi_title)}</a>
                     <div class="overlay"></div>
                   </div>
                   <span class="box-ngay-khoi-hanh"><i class="fa-regular fa-clock" aria-hidden="true"></i> {e(t['time'])}</span>
                 </div>
                 <div class="box-text">
-                  <div class="title-wrapper"><p class="product-title"><a href="#">{e(vi_title)}</a></p></div>
+                  <div class="title-wrapper"><p class="product-title"><a href="{href}">{e(vi_title)}</a></p></div>
                   <p class="op-route">{e(vi_route)}</p>
                   {meal_row}
                   <div class="price-wrapper"><span class="price"><span class="amount">{price}</span><span class="price-suffix">{e(t.get('suffix', '/khách'))}</span></span></div>
@@ -174,7 +175,7 @@ DESTS = [
 
 WHY = [
     ('TOUR RIÊNG', 'Thiết kế lịch trình theo yêu cầu, xe riêng 4–16 chỗ'),
-    ('HƯỚNG DẪN VIÊN', 'Hỗ trợ tiếng Nhật và tiếng Hàn'),
+    ('HƯỚNG DẪN VIÊN', 'Hỗ trợ tiếng Nhật'),
     ('BÁO GIÁ 24 GIỜ', 'Báo giá rõ ràng, minh bạch qua email hoặc LINE'),
     ('ĐẶT TOUR', 'Dễ dàng nhanh chóng chỉ 3 bước'),
     ('THANH TOÁN', 'Đơn giản, an toàn và linh hoạt'),
@@ -184,7 +185,7 @@ SERVICES = [
     ('#fd6666', 'Đón tiễn sân bay', 'Xe 4–16 chỗ, đón theo giờ bay, hỗ trợ qua LINE'),
     ('#003594', 'Thuê xe có tài xế', 'Xe riêng kèm tài xế, linh hoạt theo lịch trình'),
     ('#fd8008', 'Khách sạn &amp; nhà hàng', 'Đặt phòng, đặt bàn, set menu riêng cho khách'),
-    ('#89c440', 'Phiên dịch', 'Phiên dịch tiếng Nhật, tiếng Hàn cho tour và công tác'),
+    ('#89c440', 'Phiên dịch', 'Phiên dịch tiếng Nhật cho tour và công tác'),
 ]
 NEWS = [dict(href='#', img=f'danang/{i}.jpg' if f else f'{i}.jpg', cat=c, date='03/11/2026', title=t) for i, f, c, t in [
     ('tours/golf-palm-path', 0, 'Cẩm nang du lịch Tin tức', 'Golf Đà Nẵng: Bà Nà Hills, Montgomerie Links và những sân golf nên chơi'),
@@ -533,7 +534,7 @@ def main_content():
       <div class="row">
         <div class="col small-12 large-12"><div class="col-inner">
           {title('TIN TỨC', 'DU LỊCH')}
-          <p class="lead">Kinh nghiệm và thông tin du lịch Đà Nẵng, Hội An, Huế dành cho du khách Nhật Bản và Hàn Quốc</p>
+          <p class="lead">Kinh nghiệm và thông tin du lịch Đà Nẵng, Hội An, Huế dành cho du khách Nhật Bản</p>
           <div class="gap-10"></div>
           <div class="slider row-slider list-post slider-nav-outside slider-nav-push" data-slider='{{"cellAlign":"left","groupCells":true,"autoPlay":0,"dragThreshold":5,"equalize":".box-text"}}'>
             <div class="slider-viewport"><div class="slider-track">{posts}
@@ -556,7 +557,7 @@ def footer():
         <div class="col medium-5 small-12 large-5"><div class="col-inner">
           <img class="footer-logo" src="images/logo-khanh-an.jpg" width="600" height="600" alt="Khánh An Tourism" loading="lazy">
           <h3>KHÁNH AN TOURISM</h3>
-          <p><strong>📍 Địa chỉ</strong>: 108, Phạm Xuân Ẩn, Cẩm Lệ, Đà Nẵng</p>
+          <p><strong>📍 Địa chỉ</strong>: 111, Cồn Dầu 24, phường Hoà Xuân, Thành phố Đà Nẵng</p>
           <p><strong>☎️ Hotline</strong>: <a href="tel:0326978689">0326 978 689</a></p>
           <p><strong>💬 Zalo</strong>: <a href="https://zalo.me/0326978689" target="_blank" rel="noopener">0326 978 689</a></p>
           <p><strong>✉️ Email</strong>: <a href="mailto:Khanhantourism@gmail.com">Khanhantourism@gmail.com</a></p>
@@ -716,7 +717,7 @@ def contact_block(k):
   <div class="col medium-6 small-12 large-6"><div class="col-inner">
     <ul class="contact-list">{items}</ul>
     {askhtml}
-    <a class="button primary" href="https://www.google.com/maps/search/?api=1&amp;query=108+Ph%E1%BA%A1m+Xu%C3%A2n+%E1%BA%A8n+C%E1%BA%A9m+L%E1%BB%87+%C4%90%C3%A0+N%E1%BA%B5ng" target="_blank" rel="noopener">{maps}</a>
+    <a class="button primary" href="https://www.google.com/maps/search/?api=1&amp;query=111+C%E1%BB%93n+D%E1%BA%A7u+24+Ho%C3%A0+Xu%C3%A2n+%C4%90%C3%A0+N%E1%BA%B5ng" target="_blank" rel="noopener">{maps}</a>
   </div></div>
   <div class="col medium-6 small-12 large-6"><div class="col-inner contact-side">
     <p>{msg}</p>
@@ -735,10 +736,10 @@ def pk(pair, k):
     return pair[k] if k < 2 else i18n.en_page(pair[0])
 
 
-def place_gallery(slug, hero):
+def place_gallery(slug, hero, folder=None):
     """Slide ảnh đầu trang điểm đến: ảnh chính + các ảnh trong images/gallery/{slug}-N.jpg."""
     import os
-    files = [f'images/{hero}'] + [f'images/gallery/{slug}-{n}.jpg' for n in range(2, 9) if os.path.exists(f'images/gallery/{slug}-{n}.jpg')]
+    files = [f'images/{hero}'] + [f'images/gallery/{folder or slug}-{n}.jpg' for n in range(2, 9) if os.path.exists(f'images/gallery/{folder or slug}-{n}.jpg')]
     alt = e(pages.PAGES[slug]['title'])
     slides = ''.join(
         f'<figure class="pg-slide"><img src="{f}" alt="{alt} {i + 1}" width="1600" height="900"{"" if i == 0 else " loading=\"lazy\""}></figure>'
@@ -760,7 +761,9 @@ def sub_blocks(slug, lang):
     for b in pages.PAGES[slug]['blocks']:
         kind = b[0]
         if kind == 'place_img':
-            out.append(place_gallery(slug, b[1]))
+            out.append(place_gallery(slug, *b[1:]))
+        elif kind == 'book':
+            out.append('<p><a class="button primary op-book" href="#booking" role="button">Đặt Tour</a></p>')
         elif kind == 'h':
             out.append(f'<h2 class="page-h">{e(pk(b[1],k))}</h2>')
         elif kind == 'p':
@@ -802,8 +805,8 @@ def sub_main(slug, lang):
     <div class="section-content">
       <div class="row row-small">
         <div class="col small-12 large-12"><div class="col-inner">
-          <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Trang chủ</a> <i class="fa-solid fa-chevron-right" aria-hidden="true"></i> <span>{pg['title']}</span></nav>
-          <h1>{pg['title']}</h1>
+          <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Trang chủ</a> <i class="fa-solid fa-chevron-right" aria-hidden="true"></i> <span>{e(pg['title'])}</span></nav>
+          <h1>{e(pg['title'])}</h1>
           <p class="lead">{e(pk(pg['lead'],k))}</p>
         </div></div>
       </div>
@@ -821,7 +824,7 @@ def sub_main(slug, lang):
 </main>'''
 
 
-HOME_DESC = 'Khánh An Tourism — tour Đà Nẵng – Hội An – Huế, đưa đón và hướng dẫn viên tiếng Nhật, tiếng Hàn.'
+HOME_DESC = 'Khánh An Tourism — tour Đà Nẵng – Hội An – Huế, đưa đón và hướng dẫn viên tiếng Nhật.'
 HOME = finish(shell(main_content(), 'Khánh An Tourism - Trang chủ', HOME_DESC))
 
 # Trang chỉ có tiếng Nhật (mặc định) và tiếng Hàn
