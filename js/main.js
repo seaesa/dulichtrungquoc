@@ -602,6 +602,7 @@
       l('.bk-row .bk-f:last-child span') + ': ' + v('phone'),
       l('.bk-date-label') + ': ' + v('date'),
       l('.bk-qty-label') + ': ' + l('.bk-adult-label') + ' ' + v('adults') + ' / ' + l('.bk-child-label') + ' ' + v('children'),
+      l('.bk-ref-label') + ': ' + v('referral'),
       l('.bk-req-label') + ': ' + v('request')
     ];
     var text = lines.join('\n'), done = q('.bk-done');

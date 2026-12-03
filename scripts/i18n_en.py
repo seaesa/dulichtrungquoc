@@ -469,6 +469,8 @@ EN.update({
     'Người lớn': 'Adults',
     'Trẻ em': 'Children',
     'Yêu cầu': 'Requests',
+    'Mã giới thiệu': 'Referral code',
+    'Không bắt buộc': 'Optional',
     'Ghi chú thêm nếu có': 'Anything else we should know',
     'Sao chép thông tin đặt chỗ': 'Copy booking details',
     'Đã sao chép!': 'Copied!',
