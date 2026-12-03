@@ -471,6 +471,7 @@ EN.update({
     'Yêu cầu': 'Requests',
     'Mã giới thiệu': 'Referral code',
     'Không bắt buộc': 'Optional',
+    'Nhập mã giới thiệu để được giảm 500 yên.': 'Enter a referral code to get 500 yen off.',
     'Ghi chú thêm nếu có': 'Anything else we should know',
     'Sao chép thông tin đặt chỗ': 'Copy booking details',
     'Đã sao chép!': 'Copied!',

@@ -834,3 +834,4 @@ main:has(.place-gallery) .page-h { padding-bottom: 8px; border-bottom: 2px solid
 .bk-note { margin: 10px 0 0; font-size: 12.5px; line-height: 1.5; color: #777; }
 @media (max-width: 549px) { .bk-row { grid-template-columns: 1fr; gap: 0; } }
 main:has(.place-gallery) .steps { padding-left: 0; }
+.bk-promo{display:block;margin-top:4px;color:#2f7d1f;font-size:13px;font-weight:700}

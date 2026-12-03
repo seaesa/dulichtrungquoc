@@ -656,7 +656,7 @@ def booking_dialog():
       <label><span class="bk-adult-label">Người lớn</span><input type="number" name="adults" min="1" value="2" inputmode="numeric"></label>
       <label><span class="bk-child-label">Trẻ em</span><input type="number" name="children" min="0" value="0" inputmode="numeric"></label>
     </fieldset>
-    <label class="bk-f"><span class="bk-ref-label">Mã giới thiệu</span><input type="text" name="referral" autocomplete="off" placeholder="Không bắt buộc"></label>
+    <label class="bk-f"><span class="bk-ref-label">Mã giới thiệu</span><input type="text" name="referral" autocomplete="off" placeholder="Không bắt buộc"><small class="bk-promo">Nhập mã giới thiệu để được giảm 500 yên.</small></label>
     <label class="bk-f"><span class="bk-req-label">Yêu cầu</span><textarea name="request" rows="3" placeholder="Ghi chú thêm nếu có"></textarea></label>
     <button type="button" class="bk-copy"><i class="fa-regular fa-copy" aria-hidden="true"></i> <span>Sao chép thông tin đặt chỗ</span></button>
     <span class="bk-done" hidden>Đã sao chép!</span>
